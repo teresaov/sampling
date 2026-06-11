@@ -79,16 +79,16 @@ Identify and describe survey features:
 
 ```
 1. Sample type = stratified probability sample (anyone aged 15+ living in private housholds across the provinces)
-2. Sample size = 16,149
-3. Target population = anyone aged 15+ living in private housholds across the provinces
-4. Sampling frame = Statistics Canada's Household survey
-5. Survey mode(s) = online survey
-6. Timeline = collected in 2018
-7. Response rate = 41.9% 
-8. Weights = person level weight
+2. Sample size = 16,149 (the amount of people who completed the survey and fit the inclusion criteria)
+3. Target population = anyone aged 15+ living in private housholds across the provinces (inclusion criteria for sample)
+4. Sampling frame = Statistics Canada's Household survey (the entire population for the survey)
+5. Survey mode(s) = online survey (was completed on the participants' computers or phones)
+6. Timeline = collected in 2018 (yearly survey)
+7. Response rate = 41.9% (the percentage that completed the survey from the total surveys that were put out)
+8. Weights = person level weight (per individual)
 9. Data processing = data cleaning, coding, imputation, weights, analyses of variables
 10. Cleaning, imputation, etc (see above)
-11. Sources of error = sampling error, nonresponse error (queen of N/A in class), measurement error, processing error etc.
+11. Sources of error = sampling error (maybe not representatative of the entire population), nonresponse error (queen of N/A in class - error for missing data), measurement error (potential for questions not accurately measuring what we want), processing error (inaccuracies in analyses) etc.
 12. Limitations, known biases, etc (see above)
 13. Link to documentation and any additional sources used
 https://www150.statcan.gc.ca/n1/en/catalogue/45250011
