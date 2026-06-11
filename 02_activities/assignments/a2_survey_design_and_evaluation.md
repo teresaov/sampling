@@ -7,7 +7,6 @@ The goal of this assignment is to practice developing and evaluating sampling ma
 ### Part A - Survey Design:
 
 Select one of the scenarios below and design a survey to meet the need(s) outlined in the prompt.
-
 1.	In two to three sentences, describe the purpose of your survey
 2.	Describe your target population, sampling frame, sampling units, and overall sampling strategy.
 3.	Write a 5-10 question survey to address your chosen scenario below.
@@ -40,30 +39,38 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
+The number of your chosen topic: `#1`
 
 Describe the purpose of your survey:
 ```
-write your answer here...
+ The purpose of the survey is to determine employee satisfaction across the entire organization (compare rates across departments), what is working well (strengths) and what are some challenges to achieving high satisfaction resulting in high employee turnover. With particular emphasis on the entry and lower level positions.
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-write your answer here...
+ - The target population is employees at the large tech company, specifically the entry and lower level positions. 
+    - The sampling frame is the employee database from organization records.
+    - The sampling unit is each employee who completes the survey.
+    - Overall sampling strategy would be stratified sampling, having responses from entry level positiong, to mid to senior level across all departments.
 ```
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
-8. write your question here... (optional)
-9. write your question here... (optional)
-10. write your question here... (optional)
+Rate the following questions using the following 5-pt Likert scale:
+1= Strongly Disagree, 2= Disagree, 3= Neutral, 4=Agree, 5= Strongly Agree
+
+1. Overall, I am satisfied with my current job. 
+2. Overall, I would recommend this company to a friend. 
+3. I am fairly compensated for the work that I do. 
+4. I feel supported by leadership. 
+5. My workload is manageable. 
+6. I can maintain a healthy work-life balance.
+7. I see the potential to move up in the company.  
+
+Please answer the following text questions:
+8. Please provide feedback on some strengths of working in your role and this company.
+9. Please provide feedback on some challenges of working in your role and this company. 
+10. Is there anything else you would like to share? 
 ```
 
 ## Part B - Survey Evaluation:
@@ -71,7 +78,23 @@ Your 5-10 question survey:
 Identify and describe survey features:
 
 ```
-write your answer here
+1. Sample type = stratified probability sample (anyone aged 15+ living in private housholds across the provinces)
+2. Sample size = 16,149 (the amount of people who completed the survey and fit the inclusion criteria)
+3. Target population = anyone aged 15+ living in private housholds across the provinces (inclusion criteria for sample)
+4. Sampling frame = Statistics Canada's Household survey (the entire population for the survey)
+5. Survey mode(s) = online survey (was completed on the participants' computers or phones)
+6. Timeline = collected in 2018 (yearly survey)
+7. Response rate = 41.9% (the percentage that completed the survey from the total surveys that were put out)
+8. Weights = person level weight (per individual)
+9. Data processing = data cleaning, coding, imputation, weights, analyses of variables
+10. Cleaning, imputation, etc (see above)
+11. Sources of error = sampling error (maybe not representatative of the entire population), nonresponse error (queen of N/A in class - error for missing data), measurement error (potential for questions not accurately measuring what we want), processing error (inaccuracies in analyses) etc.
+12. Limitations, known biases, etc (see above)
+13. Link to documentation and any additional sources used
+https://www150.statcan.gc.ca/n1/en/catalogue/45250011
+https://www150.statcan.gc.ca/n1/pub/45-25-0001/index-eng.htm
+https://www150.statcan.gc.ca/n1/pub/45-25-0001/cat5/c33_2018.zip
+
 ```
 
 ## Rubric
